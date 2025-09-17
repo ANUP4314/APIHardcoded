@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "wUW/yMPa8vrR5t45+iUrZnltvUOO4IpscH8fqOBonyL1BPsBEYrn9anMGwwDFyz8kGLt96jrdxiNRHHmK7Ltpw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ANUP KUMAR\\OneDrive\\Desktop\\program\\AspCoreWebAPI\\AspCoreWebAPI\\AspCoreWebAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ANUP KUMAR\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\ANUP KUMAR\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\ANUP KUMAR\\.nuget\\packages\\swashbuckle.aspnetcore\\6.5.0\\swashbuckle.aspnetcore.6.5.0.nupkg.sha512",
+    "C:\\Users\\ANUP KUMAR\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.5.0\\swashbuckle.aspnetcore.swagger.6.5.0.nupkg.sha512",
+    "C:\\Users\\ANUP KUMAR\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.5.0\\swashbuckle.aspnetcore.swaggergen.6.5.0.nupkg.sha512",
+    "C:\\Users\\ANUP KUMAR\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.5.0\\swashbuckle.aspnetcore.swaggerui.6.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
